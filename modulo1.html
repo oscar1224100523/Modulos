@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Módulo 1 - Mendix Academy (Tabs Mejorados)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    /* Fondo degradado suave */
+    body {
+      background: linear-gradient(135deg, #e0f0ff 0%, #c4d9ff 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #1a1a1a;
+      min-height: 100vh;
+    }
+
+    /* Título principal más llamativo */
+    h1.mb-4.text-center {
+      font-size: 3rem;
+      font-weight: 700;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+      color: #004085;
+    }
+
+    /* Pestañas con efecto hover */
+    .nav-tabs .nav-link {
+      transition: background-color 0.3s ease, color 0.3s ease;
+      font-weight: 600;
+      color: #004085;
+    }
+
+    .nav-tabs .nav-link:hover {
+      background-color: #cce5ff;
+      color: #002752;
+    }
+
+    .nav-tabs .nav-link.active {
+      background-color: #0056b3;
+      color: white;
+      font-weight: 700;
+      border-color: #004085 #004085 #fff;
+    }
+
+    /* Contenedor de contenido con fondo blanco y sombra */
+    .tab-content {
+      background-color: white;
+      border-radius: 0 0 0.375rem 0.375rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Footer con fondo oscuro */
+    footer {
+      background-color: #004085;
+      color: white !important;
+      padding: 1rem 0;
+    }
+
+    footer hr {
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Subtítulos y listas */
+    h4 {
+      color: #003366;
+      margin-top: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+    }
+
+    /* Mejorar legibilidad en párrafos */
+    p {
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">Mendix Academy</a>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <h1 class="mb-4 text-center">Módulo 1: Introducción a Mendix</h1>
+
+    <!-- Nav tabs -->
+    <ul class="nav nav-tabs" id="modulo1Tabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="introduccion-tab" data-bs-toggle="tab" data-bs-target="#introduccion" type="button" role="tab" aria-controls="introduccion" aria-selected="true">Introducción</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="bienvenido-tab" data-bs-toggle="tab" data-bs-target="#bienvenido" type="button" role="tab" aria-controls="bienvenido" aria-selected="false">1.1 Bienvenido</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="interfaz-tab" data-bs-toggle="tab" data-bs-target="#interfaz" type="button" role="tab" aria-controls="interfaz" aria-selected="false">1.2 Interfaz Academia</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="ecosistema-tab" data-bs-toggle="tab" data-bs-target="#ecosistema" type="button" role="tab" aria-controls="ecosistema" aria-selected="false">1.3 Ecosistema Mendix</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="descargar-tab" data-bs-toggle="tab" data-bs-target="#descargar" type="button" role="tab" aria-controls="descargar" aria-selected="false">1.3.1 Descargar Studio Pro</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="perfil-tab" data-bs-toggle="tab" data-bs-target="#perfil" type="button" role="tab" aria-controls="perfil" aria-selected="false">1.3.2 Configurar Perfil</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="comprobacion-tab" data-bs-toggle="tab" data-bs-target="#comprobacion" type="button" role="tab" aria-controls="comprobacion" aria-selected="false">1.5 Comprobación</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="resumen-tab" data-bs-toggle="tab" data-bs-target="#resumen" type="button" role="tab" aria-controls="resumen" aria-selected="false">1.4 Resumen</button>
+      </li>
+    </ul>
+
+    <!-- Tab panes -->
+    <div class="tab-content p-4 border border-top-0" id="modulo1TabsContent">
+
+      <!-- Introducción -->
+      <div class="tab-pane fade show active" id="introduccion" role="tabpanel" aria-labelledby="introduccion-tab">
+        <h3>Introducción</h3>
+        <p>Bienvenido al Módulo 1 de Mendix Academy, donde comenzaremos explorando los fundamentos para que puedas iniciar tu camino en el desarrollo low-code con Mendix.</p>
+        <p>Este módulo te guiará a través de conceptos clave, la interfaz de la plataforma, el ecosistema y las primeras acciones necesarias para que te familiarices con Mendix.</p>
+      </div>
+
+      <!-- 1.1 Bienvenido -->
+      <div class="tab-pane fade" id="bienvenido" role="tabpanel" aria-labelledby="bienvenido-tab">
+        <h3>1.1 Bienvenido</h3>
+        <p>En esta sección, te damos la bienvenida formal a Mendix Academy. Aquí descubrirás la misión y visión de la plataforma y cómo Mendix puede transformar el desarrollo de software tradicional a uno más ágil y colaborativo.</p>
+        <ul>
+          <li>Introducción a la filosofía low-code.</li>
+          <li>Beneficios de usar Mendix para acelerar proyectos.</li>
+          <li>Visión general de lo que aprenderás en este curso.</li>
+        </ul>
+      </div>
+
+      <!-- 1.2 La interfaz de la Academia -->
+      <div class="tab-pane fade" id="interfaz" role="tabpanel" aria-labelledby="interfaz-tab">
+        <h3>1.2 La interfaz de la Academia</h3>
+        <p>Esta sección te introduce a la plataforma de Mendix Academy, explicando cómo navegar por los cursos, acceder a los materiales y usar las herramientas de aprendizaje disponibles.</p>
+        <h4>Elementos clave de la interfaz:</h4>
+        <ul>
+          <li>Panel de cursos y módulos.</li>
+          <li>Seguimiento de progreso.</li>
+          <li>Sección de recursos y materiales adicionales.</li>
+          <li>Foros y soporte de la comunidad.</li>
+        </ul>
+      </div>
+
+      <!-- 1.3 Ecosistema de Mendix -->
+      <div class="tab-pane fade" id="ecosistema" role="tabpanel" aria-labelledby="ecosistema-tab">
+        <h3>1.3 Ecosistema de Mendix</h3>
+        <p>Conocerás los diferentes componentes y herramientas que conforman el ecosistema Mendix, esenciales para crear aplicaciones robustas y escalables.</p>
+        <h4>Componentes principales:</h4>
+        <ul>
+          <li><strong>Mendix Studio:</strong> Editor web para usuarios de negocio.</li>
+          <li><strong>Studio Pro:</strong> Herramienta avanzada para desarrolladores.</li>
+          <li><strong>Marketplace:</strong> Biblioteca de widgets y módulos reutilizables.</li>
+          <li><strong>Comunidad Mendix:</strong> Soporte y colaboración global.</li>
+          <li><strong>Plataforma en la nube:</strong> Para desplegar y gestionar aplicaciones.</li>
+        </ul>
+      </div>
+
+      <!-- 1.3.1 Descargar Mendix Studio Pro -->
+      <div class="tab-pane fade" id="descargar" role="tabpanel" aria-labelledby="descargar-tab">
+        <h3>1.3.1 Descargar Mendix Studio Pro</h3>
+        <p>En esta sección, aprenderás cómo descargar e instalar Mendix Studio Pro, la herramienta de desarrollo profesional de Mendix.</p>
+        <h4>Pasos para descargar:</h4>
+        <ol>
+          <li>Visita la página oficial de Mendix: <a href="https://mendix.com/developer-center/studio-pro/" target="_blank" rel="noopener">Descargar Studio Pro</a>.</li>
+          <li>Crea o inicia sesión en tu cuenta Mendix.</li>
+          <li>Selecciona la versión compatible con tu sistema operativo.</li>
+          <li>Descarga e instala la aplicación siguiendo las instrucciones.</li>
+          <li>Abre Studio Pro y familiarízate con su interfaz.</li>
+        </ol>
+      </div>
+
+      <!-- 1.3.2 Configurar su perfil de comunidad -->
+      <div class="tab-pane fade" id="perfil" role="tabpanel" aria-labelledby="perfil-tab">
+        <h3>1.3.2 Configurar su perfil de comunidad</h3>
+        <p>Configurar tu perfil en la comunidad Mendix es clave para recibir soporte, colaborar con otros desarrolladores y acceder a recursos exclusivos.</p>
+        <h4>Pasos para configurar tu perfil:</h4>
+        <ul>
+          <li>Ingresa a la <a href="https://community.mendix.com" target="_blank" rel="noopener">Comunidad Mendix</a>.</li>
+          <li>Regístrate o inicia sesión con tus credenciales.</li>
+          <li>Completa tu perfil con información personal y profesional.</li>
+          <li>Personaliza tus preferencias de notificación y privacidad.</li>
+          <li>Explora foros, blogs y eventos para comenzar a interactuar.</li>
+        </ul>
+      </div>
+
+      <!-- 1.4 Resumen -->
+      <div class="tab-pane fade" id="resumen" role="tabpanel" aria-labelledby="resumen-tab">
+        <h3>1.4 Resumen</h3>
+        <p>En este módulo hemos visto:</p>
+        <ul>
+          <li>La introducción a Mendix y su ecosistema.</li>
+          <li>Cómo navegar por la Academia y usar sus herramientas.</li>
+          <li>Cómo descargar y configurar Mendix Studio Pro.</li>
+          <li>Cómo configurar tu perfil en la comunidad.</li>
+          <li>Una prueba para comprobar tus conocimientos.</li>
+        </ul>
+        <p>Con esta base, estás listo para continuar con los próximos módulos y seguir aprendiendo.</p>
+      </div>
+
+      <!-- 1.5 Comprobación de tus conocimientos -->
+      <div class="tab-pane fade" id="comprobacion" role="tabpanel" aria-labelledby="comprobacion-tab">
+        <h3>1.5 Comprobación de tus conocimientos</h3>
+        <p>Responde las siguientes preguntas para reforzar lo aprendido en este módulo:</p>
+
+        <form id="quizForm">
+          <!-- Pregunta 1 -->
+          <div class="mb-4">
+            <h5>Pregunta 1: ¿Qué es Mendix Studio Pro?</h5>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q1" id="q1a" value="correct" />
+              <label class="form-check-label" for="q1a">Una herramienta para crear, desarrollar e implementar aplicaciones innovadoras a la velocidad de la luz.</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q1" id="q1b" value="wrong" />
+              <label class="form-check-label" for="q1b">Una herramienta con la que puedes codificar tu aplicación web utilizando HTML.</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q1" id="q1c" value="wrong" />
+              <label class="form-check-label" for="q1c">Una plataforma para diseñar bases de datos relacionales.</label>
+            </div>
+          </div>
+
+          <!-- Pregunta 2 -->
+          <div class="mb-4">
+            <h5>Pregunta 2: ¿Cuál es el beneficio principal de Mendix?</h5>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q2" id="q2a" value="wrong" />
+              <label class="form-check-label" for="q2a">Permite codificar aplicaciones a bajo nivel.</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q2" id="q2b" value="correct" />
+              <label class="form-check-label" for="q2b">Permite desarrollar aplicaciones rápidamente con poco o ningún código.</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q2" id="q2c" value="wrong" />
+              <label class="form-check-label" for="q2c">Es un lenguaje de programación.</label>
+            </div>
+          </div>
+
+         
+
+        <!-- Pregunta 3 -->
+          <div class="mb-4">
+            <h5>Pregunta 3: ¿Cuál es una ventaja de configurar tu perfil en la comunidad Mendix?</h5>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q3" id="q3a" value="wrong" />
+              <label class="form-check-label" for="q3a">Recibir publicidad no deseada.</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q3" id="q3b" value="correct" />
+              <label class="form-check-label" for="q3b">Colaborar con otros desarrolladores y acceder a recursos exclusivos.</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="q3" id="q3c" value="wrong" />
+              <label class="form-check-label" for="q3c">Configurar aplicaciones automáticamente.</label>
+            </div>
+             <button type="button" id="submitQuiz" class="btn btn-primary">Enviar respuestas</button>
+        </form>
+
+        <div id="quizResults" class="mt-4" style="display:none;"></div>
+
+      </div>
+
+
+      
+
+    </div>
+  </div>
+
+  <footer class="text-center mt-5">
+    <div class="container">
+      <hr />
+      
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('submitQuiz').addEventListener('click', function() {
+      const quizForm = document.getElementById('quizForm');
+      const resultsDiv = document.getElementById('quizResults');
+      let score = 0;
+      let total = 2;
+
+      // Pregunta 1
+      const q1 = quizForm.elements['q1'].value;
+      if (q1 === 'correct') score++;
+
+      // Pregunta 2
+      const q2 = quizForm.elements['q2'].value;
+      if (q2 === 'correct') score++;
+
+      // Pregunta 3
+      const q3 = quizForm.elements['q3'].value;
+      if (q3 === 'correct') score++;
+
+      // Mostrar resultado
+      resultsDiv.style.display = 'block';
+      resultsDiv.classList.remove('text-danger', 'text-success');
+      if (score === total) {
+        resultsDiv.textContent = `¡Perfecto! Has respondido correctamente las ${total} preguntas.`;
+        resultsDiv.classList.add('text-success');
+      } else {
+        resultsDiv.textContent = `Has respondido correctamente ${score} de ${total} preguntas. Sigue practicando para mejorar.`;
+        resultsDiv.classList.add('text-danger');
+      }
+    });
+  </script>
+</body>
+</html>

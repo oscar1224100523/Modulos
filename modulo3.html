@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Módulos Mendix Academy — Módulo 3</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body { background: linear-gradient(135deg,#fff8f0 0%, #fff0e0 100%); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color:#1a1a1a; }
+    .hero{ padding:2.5rem 1rem; text-align:center }
+    h1{font-weight:800; color:#8a3b00}
+    .card{ border-radius:12px; box-shadow:0 8px 30px rgba(2,6,23,0.06) }
+    .nav-tabs .nav-link{ color:#8a3b00; font-weight:600 }
+    .nav-tabs .nav-link.active{ background:#8a3b00; color:#fff }
+    .tab-content{ background:#fff; border-radius:0 0 .5rem .5rem; padding:1.25rem }
+    footer{ background:#8a3b00; color:#fff; padding:1rem 0 }
+    p{ line-height:1.6 }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg" style="background:#8a3b00;">
+    <div class="container">
+      <a class="navbar-brand text-white" href="index.html">Mendix Academy</a>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    <div class="hero">
+      <h1>Módulo 3 — Start Building your App</h1>
+      <p class="text-muted">Sigue los subtemas y completa las tareas prácticas en Mendix Studio Pro.</p>
+    </div>
+
+    <div class="card p-3">
+      <ul class="nav nav-tabs mb-3" id="m3tabs" role="tablist">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#s3_1">3.1 Next Phase</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_2">3.2 Explore Studio Pro</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_2_1">3.2.1 Home Page</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_3">3.3 Columns & Rows</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_3_1">3.3.1 Add Columns</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_4">3.4 Buttons</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_4_1">3.4.1 Add Buttons</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_5">3.5 Pages</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_5_1">3.5.1 Create Pages</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_5_2">3.5.2 Link Pages to Buttons</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_6">3.6 Errors</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_7">3.7 Team Server</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_7_1">3.7.1 Commit Changes</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_8">3.8 Check Your Work</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_9">3.9 Summary</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s3_10">3.10 Quiz</button></li>
+      </ul>
+
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="s3_1">
+          <h4>Primera User Story</h4>
+  <blockquote style="font-style:italic; background:#f9f9f9; padding:10px; border-left:4px solid #007bff;">
+    “Como administrador, quiero poder acceder y gestionar fácilmente mis datos, para poder dirigir mi empresa de manera más eficiente.”
+  </blockquote>
+
+  <p>
+    Esta historia es un excelente punto de inicio, ya que Jimmy podrá comenzar a mover los datos más importantes
+    de sus hojas de Excel hacia la aplicación. ¡Esto le da un gran valor de inmediato!
+  </p>
+
+  <h4>Tareas necesarias</h4>
+  <ul>
+    <li>Crear una <strong>homepage</strong> que permita acceder a las páginas donde se verá la información.</li>
+    <li>Ajustar el diseño de la homepage para acomodar los nuevos botones.</li>
+    <li>Agregar los botones.</li>
+    <li>Crear las páginas a las que esos botones enlazarán.</li>
+    <li>Configurar los enlaces de los botones hacia las páginas que muestran la información en el sistema.</li>
+  </ul>
+
+  <h4>Consejo</h4>
+  <p>
+    Empieza con un prototipo funcional: aunque los datos sean simples o de prueba,
+    contar con la navegación y estructura básica ya le permitirá a Jimmy empezar a trabajar en su app.
+  </p></div>
+
+        <div class="tab-pane fade" id="s3_2">
+          <h4>3.2 Explore Mendix Studio Pro</h4>
+          <p>Studio Pro es la herramienta de desarrollo avanzada. Explora: App Explorer, Domain Model, Pages, Data Widgets, Microflows, Navigation, Security y Deployments. Familiarízate con paletas y toolbox.</p>
+          <ul>
+    <li><strong>File:</strong> abrir y cerrar documentos y proyectos.</li>
+    <li><strong>Edit:</strong> opciones relacionadas con la edición, búsqueda y preferencias.</li>
+    <li><strong>View:</strong> abrir todas las ventanas de herramientas disponibles.</li>
+    <li><strong>App:</strong> funciones relacionadas con el directorio del proyecto y paquetes de despliegue.</li>
+    <li><strong>Run:</strong> ejecutar y previsualizar la aplicación.</li>
+    <li><strong>Version Control:</strong> funciones de trabajo con Team Server.</li>
+    <li><strong>Language:</strong> administrar configuraciones de idioma y operaciones relacionadas.</li>
+    <li><strong>Help:</strong> acceso rápido a documentación y ayuda.</li>
+    <li><strong>Previous/Next:</strong> navegar entre recursos abiertos.</li>
+    <li><strong>Green triangle:</strong> ejecutar la app localmente.</li>
+    <li><strong>Red square:</strong> detener la app que se ejecuta localmente.</li>
+    <li><strong>Publish:</strong> desplegar la app en la nube.</li>
+    <li><strong>View App:</strong> ejecutar la app.</li>
+    <li><strong>Chat bubble:</strong> abrir el dashboard de la app en Mendix Portal.</li>
+    <li><strong>Shopping cart:</strong> abrir el Marketplace dentro de Studio Pro.</li>
+    <li><strong>AI icon:</strong> abrir Maia Chat y Learn.</li>
+    <li><strong>Profile image:</strong> acceder al Mendix Portal y cerrar sesión.</li>
+  </ul>
+ </div>
+
+        <div class="tab-pane fade" id="s3_2_1">
+          <h4>3.2.1 Create the Home Page of Your App</h4>
+          <p>Crear la página de inicio: añade un layout, header, áreas de contenido y placeholders para cursos o tarjetas. Define la navegación hacia otras páginas desde botones o menús.</p>
+         <h4>1. Set the first story to In Progress</h4>
+  <p>
+    To show the progress on the Board page, drag and drop the first user story to the <strong>In Progress</strong> lane. 
+    Alternatively, click on the story card and change the <strong>Status</strong> dropdown to <em>In Progress</em>.
+  </p>
+  <p>
+    Now, on the Board tab, the story is in the <strong>In Progress</strong> column.
+  </p>
+
+  <h4>2. Open the homepage in Studio Pro</h4>
+  <p>
+    Go back to <strong>Studio Pro</strong> to start working on the homepage. If it’s not open, double-click <strong>Home_Web</strong> in the App Explorer.
+  </p>
+  <p>
+    The homepage contains introductory information about building an app. Read it carefully, as you’ll remove this content later.
+  </p>
+
+  <h4>3. Change the main title</h4>
+  <p>
+    Double-click the title that says <em>Welcome to your homepage</em> and change it to <strong>LearnNow Training Management</strong>. Click <strong>OK</strong> to save.
+  </p>
+
+  <h4>4. Remove introductory sections</h4>
+  <p>
+    Click on the circle with 1 in it, use the breadcrumb to select the <strong>Layoutgrid</strong>, and press <strong>Delete</strong>. Repeat this process for sections 2 and 3.
+  </p>
+
+  <h4>5. Remove extra columns</h4>
+  <p>
+    Delete the second and third columns, leaving only the main content column so your homepage looks clean and ready for new widgets and buttons.
+  </p>
+ </div>
+
+        <div class="tab-pane fade" id="s3_3">
+          <h4>3.3 Columns and Rows</h4>
+          <p>Las columnas y filas permiten estructurar el contenido responsivamente. Mendix ofrece contenedores con grid que facilitan dividir el espacio en columnas y filas.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_3_1">
+          <h4>3.3.1 Add Columns to Your App</h4>
+          <h3>Widgets</h3>
+
+  <p>
+    Widgets are anything you get from the <strong>Toolbox</strong> and put on a page in Mendix. 
+    The homepage title you just edited is a widget, and the layout grids you deleted (with the content inside) are also widgets. Buttons are widgets too. 
+    Widgets are grouped into different sections in the Toolbox depending on their type.
+  </p>
+
+  <h4>Layout Grid</h4>
+  <p>
+    The <strong>layout grid</strong> is a Structure widget that gives spatial structure to your pages. 
+    It contains one or more rows, and each row contains one or more columns. Rows are displayed vertically, taking the height of the tallest column. Columns are displayed horizontally and can be configured in three sizing modes: <strong>Auto-Fit</strong>, <strong>Auto-Fill</strong>, and <strong>Manual</strong>.
+  </p>
+  <p>
+    For Jimmy’s homepage, you’ll use the Manual setting. In Manual mode, each row can have a maximum of 12 columns. 
+    Each column has a weight (1–12) indicating how much horizontal space it occupies. 
+    A weight of 12 means full width, 6 means half, and the total weight of a row cannot exceed 12.
+  </p>
+
+  <h4>Responsive Pages</h4>
+  <p>
+    Mendix pages automatically adjust to desktop, tablet, and mobile devices. Use the buttons at the top center of the editor to preview each configuration. 
+    This <strong>responsive behavior</strong> ensures your page looks good on any device without having to design multiple versions. You can even customize rows and columns for each configuration.
+  </p>
+
+  <h4>Containers</h4>
+  <p>
+    Containers are widgets that can hold other widgets. <strong>Layout grids</strong> are a type of container. Containers allow you to group widgets so they can be moved, hidden, styled, or aligned together. You can also nest containers within other containers to create complex layouts.
+  </p>
+
+  <h4>Homepage Content</h4>
+  <p>
+    Based on Jimmy’s wireframes, your homepage should include:
+  </p>
+  <ul>
+    <li>The courses LearnNow provides</li>
+    <li>The locations where training events can be hosted</li>
+    <li>The teachers that work for Jimmy</li>
+    <li>The trainees who have signed up or will sign up for training events</li>
+  </ul>
+</div>
+
+        <div class="tab-pane fade" id="s3_4">
+          <h4>3.4 Buttons</h4>
+          <p>Los botones disparan acciones, microflows o navegación. Define textos claros y usa estilos consistentes. Considera estados deshabilitado/cargando para UX.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_4_1">
+          <h4>3.4.1 Add Buttons to Your Home Page</h4>
+          <p>Coloca botones para acciones principales: "Inscribirse", "Ver curso", "Perfil". Asigna microflows o navegación a cada botón y prueba los flujos completos.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_5">
+          <h4>3.5 Pages</h4>
+          <p>Las páginas contienen la UI de la aplicación. Crea páginas para listado de cursos, detalle de curso, perfil y administración. Mantén consistencia en layout y navegación.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_5_1">
+          <h4>3.5.1 Create Pages</h4>
+          <p>Crear páginas desde el módulo Pages: elige layout, añade widgets y enlaza datos del Domain Model. Usa snippets y templates para evitar repetición.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_5_2">
+          <h4>3.5.2 Link Your Pages to the Buttons</h4>
+          <p>Enlaza botones a páginas mediante la propiedad de On Click (navigate) o llamando microflows que redireccionen. Verifica que la navegación pasa los parámetros necesarios (ej. id del curso).</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_6">
+          <h4>3.6 Errors</h4>
+          <p>Gestiona errores con mensajes claros y control de excepciones en microflows. Añade validaciones en entidades y muestra mensajes amigables al usuario.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_7">
+          <h4>3.7 Team Server</h4>
+          <p>Team Server gestiona control de versiones colaborativo. Aprende a sincronizar cambios, resolver conflictos y colaborar con otros miembros.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_7_1">
+          <h4>3.7.1 Commit changes</h4>
+          <p>Después de hacer cambios locales, haz commit y push (o 'Commit' en Team Server). Incluye mensajes descriptivos y vincula a la user story cuando sea posible.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_8">
+          <h4>3.8 Check Your Work</h4>
+          <p>Prueba cada flujo, ejecuta casos de uso, revisa permisos y valida datos. Pide a otro miembro del equipo que haga una revisión cruzada (peer review).</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_9">
+          <h4>3.9 Summary</h4>
+          <p>Has construido la base de la app: homepage, layouts, navegación, páginas y flujos. Asegura pruebas y commits regulares para mantener la colaboración.</p>
+        </div>
+
+        <div class="tab-pane fade" id="s3_10">
+          <h4>3.10 Knowledge Check</h4>
+          <p>Responde el quiz a continuación:</p>
+
+          <form id="quiz3Form">
+            <div class="mb-3">
+              <strong>Question 1: A page is responsive when:</strong>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q1" id="q1a" value="A"><label class="form-check-label" for="q1a">It allows dynamic data to be displayed</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q1" id="q1b" value="B"><label class="form-check-label" for="q1b">It includes user interaction</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q1" id="q1c" value="C"><label class="form-check-label" for="q1c">It works and looks good on all devices</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q1" id="q1d" value="D"><label class="form-check-label" for="q1d">It rotates as you rotate your mobile</label></div>
+            </div>
+
+            <div class="mb-3">
+              <strong>Question 2: How many rows can a page have?</strong>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2a" value="A"><label class="form-check-label" for="q2a">As many as you need</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2b" value="B"><label class="form-check-label" for="q2b">1</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2c" value="C"><label class="form-check-label" for="q2c">12</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2d" value="D"><label class="form-check-label" for="q2d">4</label></div>
+            </div>
+
+            <div class="mb-3">
+              <strong>Question 3: It is possible to place multiple widgets in a container.</strong>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q3" id="q3a" value="False"><label class="form-check-label" for="q3a">False</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q3" id="q3b" value="True"><label class="form-check-label" for="q3b">True</label></div>
+            </div>
+
+            <div class="mb-3">
+              <strong>Question 4: You downloaded the latest version of the project from the Team Server and made some changes to the app. What do you need to do next so that your team members can view your changes?</strong>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q4" id="q4a" value="Commit"><label class="form-check-label" for="q4a">Commit your app to the Team Server</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q4" id="q4b" value="Sync"><label class="form-check-label" for="q4b">Synchronize with the Team Server</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q4" id="q4c" value="Publish"><label class="form-check-label" for="q4c">Publish your app to the cloud</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q4" id="q4d" value="UpdateStory"><label class="form-check-label" for="q4d">Update the user story from Running to Done</label></div>
+            </div>
+
+            <button type="button" id="submitQuiz3" class="btn btn-primary">Enviar respuestas</button>
+          </form>
+
+          <div id="quiz3Results" class="mt-3" style="display:none"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center">
+    <div class="container">
+      <hr style="border-color: rgba(255,255,255,0.12)" />
+      <div><a href="index.html" class="text-white fw-bold">Volver a la portada</a></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Correct answers
+    const answers3 = { q1: 'C', q2: 'A', q3: 'True', q4: 'Commit' };
+
+    document.getElementById('submitQuiz3').addEventListener('click', function(){
+      const form = document.getElementById('quiz3Form');
+      let score = 0; const total = Object.keys(answers3).length;
+      const q1 = (form.elements['q1'].value || ''); if (q1 === answers3.q1) score++;
+      const q2 = (form.elements['q2'].value || ''); if (q2 === answers3.q2) score++;
+      const q3 = (form.elements['q3'].value || ''); if (q3 === answers3.q3) score++;
+      const q4 = (form.elements['q4'].value || ''); if (q4 === answers3.q4) score++;
+
+      const out = document.getElementById('quiz3Results'); out.style.display = 'block';
+      if (score === total) {
+        out.innerHTML = `<div class="alert alert-success">¡Perfecto! Has respondido correctamente las ${total} preguntas.</div>`;
+      } else {
+        out.innerHTML = `<div class="alert alert-warning">Has acertado ${score} de ${total} preguntas. Respuestas correctas: <ul>${Object.entries(answers3).map(([k,v])=>`<li>${k.toUpperCase()}: ${v}</li>`).join('')}</ul></div>`;
+      }
+      out.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+  </script>
+</body>
+</html>

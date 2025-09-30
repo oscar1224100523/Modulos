@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selecciona un Módulo — Mendix Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body {
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: linear-gradient(135deg,#e8f4ff 0%, #d7eaff 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding:2rem;
+    }
+    .card {
+      width:100%;
+      max-width:900px;
+      border-radius:12px;
+      box-shadow:0 8px 30px rgba(2,6,23,0.08);
+    }
+    .module-btn {
+      height:120px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.25rem;
+      font-weight:700;
+      border-radius:10px;
+      transition:transform .15s ease, box-shadow .15s ease;
+      cursor:pointer;
+    }
+    .module-btn:hover { transform:translateY(-6px); box-shadow:0 10px 30px rgba(2,6,23,0.12); }
+    .m1 { background: linear-gradient(90deg,#cce5ff,#99ccff); color:#002752; }
+    .m2 { background: linear-gradient(90deg,#e6ffe6,#bfffbf); color:#004d00; }
+    .m3 { background: linear-gradient(90deg,#fff0cc,#ffe199); color:#5a4200; }
+  </style>
+</head>
+<body>
+  <div class="card p-4">
+    <h1 class="text-center mb-3" style="color:#003366">Mendix Academy</h1>
+    <p class="text-center text-muted mb-4">Haz clic en el módulo que quieras abrir.</p>
+
+    <div class="row g-3">
+      <div class="col-12 col-md-4">
+        <a href="modulo1.html" class="d-block module-btn m1 text-decoration-none text-center">Módulo 1<br><small style="font-weight:600">Introducción a Mendix</small></a>
+      </div>
+      <div class="col-12 col-md-4">
+        <a href="modulo2.html" class="d-block module-btn m2 text-decoration-none text-center">Módulo 2<br><small style="font-weight:600">Becoming a Rapid Developer</small></a>
+      </div>
+      <div class="col-12 col-md-4">
+        <a href="modulo3.html" class="d-block module-btn m3 text-decoration-none text-center">Módulo 3<br><small style="font-weight:600">Start Building your App</small></a>
+      </div>
+    </div>
+
+    
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

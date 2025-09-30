@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Módulo 2 - Becoming a Rapid Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body {
+      background: linear-gradient(135deg,#e6fff0 0%, #c7ffe0 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #0f172a;
+      min-height: 100vh;
+    }
+    h1.mb-4.text-center {
+      font-size: 2.4rem; color:#0b5a3a; font-weight:800;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.06);
+    }
+    .nav-tabs .nav-link { color:#0b5a3a; font-weight:600; }
+    .nav-tabs .nav-link.active { background:#0b5a3a; color:#fff; }
+    .tab-content { background:#fff; border-radius:0 0 .5rem .5rem; box-shadow:0 6px 20px rgba(2,6,23,0.06); }
+    footer { background:#0b5a3a; color:#fff; padding:1rem 0; }
+    p { line-height:1.6; }
+    .qa .q { border:1px solid rgba(2,6,23,0.04); padding:12px; border-radius:8px; background:linear-gradient(180deg,#fff,#f7fffb); }
+    /* make tab list horizontally scrollable on small screens */
+    .nav-scroll { overflow-x:auto; white-space:nowrap; -webkit-overflow-scrolling:touch; }
+    .nav-scroll .nav-item { display:inline-block; float:none; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg" style="background:#0b5a3a;">
+    <div class="container">
+      <a class="navbar-brand text-white" href="index.html">Mendix Academy</a>
+    </div>
+  </nav>
+
+  <div class="container mt-4 mb-5">
+    <h1 class="text-center">Módulo 2: Becoming a Rapid Developer</h1>
+
+    <!-- Tabs (scrollable for many items) -->
+    <div class="nav-scroll mb-3">
+      <ul class="nav nav-tabs" id="m2tabs" role="tablist">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#s2_1">2.1 ALM</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_2">2.2 LearnNow</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_2_1">2.2.1 Nueva App</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_2_2">2.2.2 Overview</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_3">2.3 Metodología</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_4">2.4 Roles</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_5">2.5 Build Team</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_5_1">2.5.1 Invitar</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_6">2.6 User Stories</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_7">2.7 Jimmy</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_8">2.8 Wireframe</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_8_1">2.8.1 Homepage</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_9">2.9 Epics</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_10">2.10 Adding US</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_10_1">2.10.1 Primer US</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_10_2">2.10.2 Importar US</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_10_3">2.10.3 Crear Epics</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_10_4">2.10.4 Nuevo Sprint</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_11">2.11 Resumen</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s2_12">2.12 Quiz</button></li>
+      </ul>
+    </div>
+
+    <div class="tab-content p-4" id="m2tabsContent" style="min-height:360px;">
+      <!-- 2.1 -->
+      <div class="tab-pane fade show active" id="s2_1">
+        <h3>2.1 Application Lifecycle Management (ALM)</h3>
+        <p>ALM abarca planificación, desarrollo, pruebas, despliegue y mantenimiento. En Mendix implica control de versiones (Team Server / Git), entornos (dev/QA/prod), CI/CD y trazabilidad entre requirements - commits - releases.</p>
+        <div style="text-align: center;">
+             <img src="1.jpg" alt="Mi Imagen" width="300">
+        </div>
+
+  <h4>1. Captura</h4>
+  <p>El ciclo de vida de la aplicación comienza aquí. Mendix facilita el proceso de ideación ofreciendo diversas funciones de colaboración. Por ejemplo:</p>
+  <ul>
+    <li>Usar <strong>Buzz</strong> para generar ideas con tus compañeros de equipo.</li>
+    <li>Hacer preguntas y crear encuestas.</li>
+    <li>Tomar decisiones de manera colaborativa.</li>
+  </ul>
+
+  <h4>2. Desarrollar</h4>
+  <p>Luego, el equipo accede a <strong>Studio Pro</strong>. Mendix ofrece un sistema donde todos los miembros del equipo pueden colaborar entre sí. Algunas acciones clave:</p>
+  <ul>
+    <li>Sincronizar y controlar el desarrollo de la aplicación mediante el Portal de Mendix y Team Server.</li>
+    <li>Integrar el trabajo de varios desarrolladores en una sola versión gracias al control de versiones.</li>
+  </ul>
+
+  <h4>3. Desplegar</h4>
+  <p>Cuando la aplicación está lista para probarse o lanzarse, Mendix facilita la fase de implementación con un solo clic. Los usuarios pueden acceder directamente desde su móvil, portátil u otros dispositivos.</p>
+
+  <h4>4. Iterar / Retroalimentación</h4>
+  <p>Una vez que los usuarios acceden a la aplicación, pueden proporcionar comentarios directamente desde ella. Los desarrolladores pueden ver y gestionar estos comentarios en el Portal de Mendix, lo que inicia una nueva fase de captura. El ciclo se repite según sea necesario hasta que la aplicación esté completa, realizando iteraciones constantes.</p>
+
+  <h4>¿Por qué Mendix apoya ALM?</h4>
+  <p>Mendix apoya a ALM porque desarrollar aplicaciones transformadoras a gran velocidad requiere:</p>
+  <ul>
+    <li>Experimentación rápida.</li>
+    <li>Iteraciones frecuentes.</li>
+    <li>Colaboración estrecha entre la empresa y el departamento de TI.</li>
+  </ul>
+  <p>Mientras que muchas herramientas de desarrollo se centran solo en la implementación, Mendix apoya cada etapa del ciclo. Reúne equipos pequeños e interdisciplinarios y crea un lenguaje común entre la empresa y el departamento de TI.</p>
+
+        </div>
+
+      <!-- 2.2 -->
+      <div class="tab-pane fade" id="s2_2">
+        <h3>2.2 Our Use Case: LearnNow</h3>
+        <h4>Tipo de usuario</h4>
+  <p>
+    Primero, pensemos en los usuarios. ¿Quién va a usar la aplicación?  
+    La app está creada principalmente para <strong>Jimmy</strong>.  
+    Sin embargo, <strong>profesores</strong> y <strong>estudiantes</strong> también podrán ver y usar partes de la aplicación.
+  </p>
+
+  <h4>Valor empresarial</h4>
+  <ul>
+    <li><strong>Jimmy</strong> quiere estar al tanto de las capacitaciones que ofrece, mantenerlas actualizadas, añadir nuevos cursos, asignar profesores, programarlos y ver participantes.</li>
+    <li><strong>Los profesores</strong> necesitan ver cuándo impartirán la próxima clase, conocer la lista de estudiantes y acceder a los datos de cada participante. Si los estudiantes llegan tarde, quieren poder contactarlos.</li>
+    <li><strong>Los estudiantes</strong> desean ver los cursos disponibles y cuándo están programados.</li>
+  </ul>
+
+  <h4>Qué</h4>
+  <p>En base a estas necesidades, podemos definir lo que se debe crear:</p>
+  <ul>
+    <li>Una visión general de todos los cursos de formación.</li>
+    <li>Opciones para agregar, editar o eliminar cursos.</li>
+    <li>Un calendario detallado con la programación de cada curso.</li>
+    <li>Acceso a la dirección de correo electrónico de cada participante (para los profesores).</li>
+  </ul>
+
+  <h4>Resultado</h4>
+  <p>Con la información de usuarios, valores y necesidades, se pueden escribir las siguientes historias de usuario:</p>
+  <blockquote>
+    Como administrador, quiero poder agregar una nueva capacitación, para poder mantener mis capacitaciones actualizadas.
+  </blockquote>
+  <blockquote>
+    Como administrador, quiero poder editar una capacitación, para poder mantener mis capacitaciones actualizadas.
+  </blockquote>
+  <blockquote>
+    Como profesor, necesito poder ver la dirección de correo electrónico de cada participante, para poder enviarles sus certificados de participación.
+  </blockquote>
+</div>
+
+      <!-- 2.2.1 -->
+      <div class="tab-pane fade" id="s2_2_1">
+        <h3>2.2.1 Create a New App</h3>
+        <p>
+    ¡Es momento de crear tu proyecto en Mendix! De esta forma, podrás planificar el trabajo que debe realizarse y comenzar a construir tu aplicación.
+  </p>
+
+  <h4>Pasos para crear la app</h4>
+  <ol>
+    <li>Descarga, instala y ejecuta <strong>Studio Pro 11.0.0</strong>.</li>
+    <li>Haz clic en <strong>Create New App</strong> y selecciona el punto de inicio <em>Blank Web App</em>.</li>
+    <li>Haz clic en <strong>Use this starting point</strong> y proporciona el nombre de la aplicación: 
+        <em>LearnNow Training Management</em>.</li>
+    <li>Haz clic en <strong>Create App</strong> y espera mientras Mendix prepara tu aplicación.</li>
+    <li>Una vez abierta en Studio Pro, visualiza tu aplicación en el <strong>Mendix Portal</strong> haciendo clic en 
+        el botón <em>Project Dashboard</em> en la esquina superior derecha (junto al ícono del carrito).</li>
+  </ol>
+
+  <p>
+    ¡Listo! Ya has creado tu proyecto y estás listo para dar los primeros pasos en la construcción de tu aplicación en Mendix.
+  </p>
+</div>
+
+      <!-- 2.2.2 -->
+      <div class="tab-pane fade" id="s2_2_2">
+        <h3>2.2.2 Explore the Overview</h3>
+        <p>La vista Overview muestra estado de builds, entornos, miembros y logs. En Studio Pro revisa App Explorer, Domain Model, Pages, Microflows y Navigation para entender la estructura del proyecto.</p>
+        <p><strong>Qué comprobar:</strong> dependencias importadas, módulos del marketplace, tests configurados y settings de seguridad.</p>
+      </div>
+
+      <!-- 2.3 -->
+      <div class="tab-pane fade" id="s2_3">
+        <h3>2.3 Project Methodology</h3>
+        <p>
+    Durante muchos años, los desarrolladores de software usaban métodos definidos para trabajar y gestionar proyectos, 
+    como <strong>Waterfall</strong>. En este enfoque, los requisitos se definían al inicio del proyecto y el trabajo 
+    se programaba para un período de tiempo largo.
+  </p>
+
+  <p>
+    Sin embargo, las necesidades del mercado cambian rápidamente y los requisitos de los proyectos se vuelven más 
+    complejos. Las metodologías como Waterfall no pueden responder a tiempo a los nuevos desafíos. En 2012, Gartner 
+    publicó una investigación titulada <em>The End of the Waterfall as We Know It</em>, donde se mostró que cuanto 
+    más largo es un proyecto en cascada, mayor es el riesgo de fracaso.
+  </p>
+
+  <p>
+    Para desarrollar aplicaciones transformadoras se requiere <strong>experimentación rápida</strong>, 
+    <strong>iteraciones frecuentes</strong> y una <strong>colaboración cercana</strong> entre el área de negocio y TI.  
+    La solución moderna a estos problemas se llama <strong>desarrollo ágil (Agile)</strong>.
+  </p>
+
+  <p>
+    Con Agile, la productividad y los resultados de los proyectos mejoran al priorizar la <strong>velocidad</strong> 
+    y la <strong>agilidad</strong>.
+  </p>
+    </div>
+
+      <!-- 2.4 -->
+      <div class="tab-pane fade" id="s2_4">
+        <h3>2.4 App Roles</h3>
+        <p>
+    Dentro de un equipo Scrum en Mendix existen varios roles clave. Cada uno es responsable de tareas específicas para 
+    asegurar que el proyecto sea exitoso.
+  </p>
+
+  <h4>Scrum Roles</h4>
+  <ul>
+    <li>
+      <strong>Product Owner:</strong> Se encarga de dar seguimiento a las expectativas de los stakeholders, además de 
+      definir la visión y los requisitos de la aplicación.
+    </li>
+    <li>
+      <strong>Scrum Master:</strong> Asegura que el equipo Scrum trabaje de acuerdo con la metodología. Se enfoca en 
+      optimizar procesos dentro del equipo. Si el equipo se queda atascado por factores externos, es el Scrum Master 
+      quien debe eliminar esos impedimentos.
+    </li>
+    <li>
+      <strong>Development Team:</strong> Está formado por las personas que realmente construyen la aplicación. Un 
+      equipo de Mendix generalmente consta de 2 a 3 miembros, que pueden ser ingenieros, diseñadores, arquitectos o testers.
+    </li>
+  </ul>
+
+  <p>
+    Todos los miembros del equipo Scrum trabajan juntos para asegurar el éxito del proyecto, idealmente compartiendo 
+    conocimientos para que el avance no dependa de una sola persona.
+  </p>
+  <div style="text-align: center;">
+             <img src="roles.jpg" alt="Mi Imagen" width="300">
+        </div>
+</div>
+
+      <!-- 2.5 -->
+      <div class="tab-pane fade" id="s2_5">
+        <h3>2.5 Build a Team in Mendix</h3>
+        <p>Organiza el equipo: roles (PO, Devs, QA), canales de comunicación, convenciones de código y estrategia de ramas. Define responsabilidades claras y normas de PR.</p>
+        <p><strong>Integraciones:</strong> Slack/Teams para notificaciones, Jira/Azure para trazabilidad y pipelines para integración continua.</p>
+      </div>
+
+      <!-- 2.5.1 -->
+      <div class="tab-pane fade" id="s2_5_1">
+        <h3>2.5.1 Invite Members to your App</h3>
+        <p>Para invitar: desde Mendix Cloud/App Management &gt; Access/Team, añadir emails, asignar rol (Developer/Viewer/Admin) y enviar invitación. Comprueba el estado y roles periódicamente.</p>
+        <p><strong>Consejos:</strong> crear grupos si administras muchos usuarios y documentar permisos esperados por rol.</p>
+      </div>
+
+      <!-- 2.6 -->
+      <div class="tab-pane fade" id="s2_6">
+        <h3>2.6 User Stories</h3>
+        <p>Formato: <em>Como [rol], quiero [acción], para [beneficio]</em>. Añade criterios de aceptación y definición de done. Las historias deben ser independientes, negociables, valiosas, estimables, pequeñas y testeables (INVEST).</p>
+        <p><strong>Ejemplo:</strong> "Como estudiante, quiero inscribirme en un curso para acceder al material" — criterios: formulario visible, validación de cupo, notificación por correo).</p>
+      </div>
+
+      <!-- 2.7 -->
+      <div class="tab-pane fade" id="s2_7">
+        <h3>2.7 Jimmy's User Story</h3>
+        <p>Historia ejemplo para Jimmy: "Como Jimmy (estudiante), quiero registrarme en un curso y consultar mi avance por módulo". Incluye criterios, flujo principal y flujos alternativos (aprobación manual, cupos agotados, errores de pago si aplica).</p>
+        <h4>User type</h4>
+  <p>
+    First, let’s think about the users. Who is going to use the app?  
+    The app is mainly created for <strong>Jimmy</strong> himself.  
+    However, <strong>teachers</strong> and <strong>students</strong> should also be able to view parts of the app.
+  </p>
+
+  <h4>Business value</h4>
+  <ul>
+    <li><strong>Jimmy</strong> wants to keep track of the various trainings his company offers, keep them up-to-date, add new courses, assign teachers, schedule them, and see who is participating in each course and when.</li>
+    <li><strong>Teachers</strong> want to know when their next class is, see the list of students, check participant details, and be able to contact late participants.</li>
+    <li><strong>Students</strong> want to view an overview of the available courses and when they are scheduled.</li>
+  </ul>
+
+  <h4>What</h4>
+  <p>Based on the users and their needs, we can define what features are required:</p>
+  <ul>
+    <li>An overview of all training courses.</li>
+    <li>An option to add, edit, or delete courses.</li>
+    <li>A detailed calendar showing when each course will be held.</li>
+    <li>For teachers: access to the email address of each participant to contact them if needed.</li>
+  </ul>
+
+  <h4>Outcome</h4>
+  <p>From the user types, business values, and needs, we can distill the following user stories for Jimmy’s app:</p>
+  <blockquote>
+    As an administrator, I want to be able to add a new training, so that I can keep my trainings up-to-date.
+  </blockquote>
+  <blockquote>
+    As an administrator, I want to be able to edit a training, so that I can keep my trainings up-to-date.
+  </blockquote>
+  <blockquote>
+    As a teacher, I need to be able to view the email address of each participant, so that I can send them their certificates of participation.
+  </blockquote>
+ </div>
+
+      <!-- 2.8 -->
+      <div class="tab-pane fade" id="s2_8">
+        <h3>2.8 Create a Wireframe</h3>
+        <p>Wireframes permiten validar estructura y navegación sin diseño final. Haz versiones low-fidelity y luego itera a media/high-fidelity. En Mendix usa páginas placeholder y componentes reutilizables.</p>
+        <p><strong>Checklist:</strong> navegación clara, CTA visibles, zonas prioritarias y experiencia móvil contemplada.</p>
+      </div>
+
+      <!-- 2.8.1 -->
+      <div class="tab-pane fade" id="s2_8_1">
+        <h3>2.8.1 Create Wireframes for your Homepage</h3>
+         <p>
+    Al igual que las user stories, un <strong>wireframe</strong> es una forma de decidir qué se va a trabajar antes de comenzar.
+    Es una manera visual sencilla de diseñar las funcionalidades básicas de la aplicación que quieres desarrollar.
+  </p>
+
+  <h4>¿Cómo hacer un wireframe?</h4>
+  <p>
+    El medio no importa: puede hacerse en una pizarra, con software de diseño o incluso en una servilleta.
+    No necesita ser detallado ni perfecto — su propósito es eliminar la incertidumbre del diseño de la interfaz
+    antes de empezar a desarrollar.
+  </p>
+
+  <h4>Trabajo en equipo</h4>
+  <p>
+    Jimmy y su equipo se reúnen y realizan una animada sesión de dibujo de wireframes. Discutir en grupo les ayuda
+    a entender mejor el propósito de la aplicación y cuáles son los elementos más importantes que debe contener.
+    Ahora saben exactamente qué construir cuando empiecen a desarrollar la app.
+  </p>
+
+  <h4>Consejos prácticos</h4>
+  <ul>
+    <li>Empieza con baja fidelidad (rectángulos y etiquetas) y ve subiendo el detalle según consenso.</li>
+    <li>Prioriza la navegación y las acciones clave (CTA) en cada pantalla.</li>
+    <li>Valida los wireframes con stakeholders antes de codificar.</li>
+    <li>Haz versiones para escritorio y móvil (responsive).</li>
+  </ul>
+
+  <h4>Ejemplo rápido (wireframe textual)</h4>
+  <pre style="background:#f7f7f7;padding:10px;border-radius:6px;">
+Header
+------------------------------------------------
+| Logo | Buscar cursos [____] | Perfil (Jimmy) |
+------------------------------------------------
+
+[ Banner: LearnNow — Cursos destacados ]
+
+[ Tarjeta Curso ]
+Título: Curso A
+Profesor: Ana
+Fecha: 01/11/2025
+[ Ver curso ] [ Inscribirse ]
+
+[ Calendario | Panel de progreso | Contacto ]
+  </pre>
+
+  <p>¿Quieres que convierta este wireframe textual en una maqueta HTML/CSS real (placeholder) para tu módulo — por ejemplo con tarjetas y un calendario falso — para que puedas mostrarlo directamente en la página? Si sí, dime si prefieres que incluya imágenes placeholder o SVG simples.</p>
+
+</div>
+
+      <!-- 2.9 -->
+      <div class="tab-pane fade" id="s2_9">
+        <h3>2.9 Epics</h3>
+        <p>Epics agrupan historias relacionadas (ej. "Gestión de Cursos"). Sirven para planificar releases y comunicar visión. Rompe epics en historias pequeñas antes de asignarlas a sprints.</p>
+        <p><strong>Ejemplo:</strong> Epic "Onboarding de Estudiantes" → historias: registro, completar perfil, tutorial inicial.</p>
+      </div>
+
+      <!-- 2.10 -->
+      <div class="tab-pane fade" id="s2_10">
+        <h3>2.10 Adding User Stories</h3>
+        <p>Al añadir: título claro, descripción, criterios de aceptación, prioridad, estimación y etiquetas. Relaciona con epic/release y asigna owner.</p>
+        <p><strong>Recomendación:</strong> mantener historias pequeñas y con valor de negocio para entregarlas en un sprint.</p>
+      </div>
+
+      <!-- 2.10.1 -->
+      <div class="tab-pane fade" id="s2_10_1">
+        <h3>2.10.1 Add your First User Story</h3>
+        <p>Paso a paso: Backlog &gt; Add user story &gt; Completa título, descripción y criterios &gt; Asigna prioridad/estimación &gt; Guarda y vincula a sprint. Luego crea rama para desarrollarla.</p>
+        <p><strong>Consejo:</strong> comenzar por una historia que entregue valor visible (MVP) y sea viable dentro del sprint.</p>
+      </div>
+
+      <!-- 2.10.2 -->
+      <div class="tab-pane fade" id="s2_10_2">
+        <h3>2.10.2 Import User Stories</h3>
+        <p>Prepara CSV con columnas mapeadas (title, description, priority, estimate, epic). Haz una importación de prueba y corrige mapeos antes de importar el lote completo. Integraciones típicas: Jira → Mendix backlog.</p>
+      </div>
+
+      <!-- 2.10.3 -->
+      <div class="tab-pane fade" id="s2_10_3">
+        <h3>2.10.3 Create Epics</h3>
+        <p>Crear epic desde backlog: nombre, descripción y objetivo. Añade o mueve historias al epic y usa epics para agrupar por release o iniciativa estratégica.</p>
+      </div>
+
+      <!-- 2.10.4 -->
+      <div class="tab-pane fade" id="s2_10_4">
+        <h3>2.10.4 Start a New Sprint</h3>
+        <p>Selecciona historias prioritarias que encajen en la capacidad del equipo, define duración (1-2 semanas), asigna responsables y tareas. Realiza daily stand-ups y finaliza con review y retrospectiva.</p>
+        <p><strong>Métricas:</strong> velocidad por sprint, % historias completadas, defectos en QA.</p>
+      </div>
+
+      <!-- 2.11 -->
+      <div class="tab-pane fade" id="s2_11">
+        <h3>2.11 Summary</h3>
+        <p>Resumen del módulo: ALM, caso LearnNow, colaboración en equipo, user stories, wireframes, epics y cómo arrancar sprints. Prioriza siempre validar con usuarios y mantener trazabilidad.</p>
+        <p><strong>Próximos pasos:</strong> implementar la primera historia, crear pipeline de QA y empezar a iterar según feedback.</p>
+      </div>
+
+      <!-- 2.12 Quiz (REPLACED QUESTIONS) -->
+      <div class="tab-pane fade" id="s2_12">
+        <h3>2.12 Knowledge Check — Test (3 preguntas)</h3>
+        <p>Responde las siguientes 3 preguntas y presiona <strong>Enviar</strong> para ver tu resultado.</p>
+
+        <form id="quiz2Form">
+          <div class="qa mb-3">
+            <!-- Question 1 -->
+            <div class="q mb-2">
+              <strong>Question 1: You can create a new app from the Mendix Portal.</strong>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q1" id="q1true" value="True"><label class="form-check-label" for="q1true">True</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q1" id="q1false" value="False"><label class="form-check-label" for="q1false">False</label></div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="q mb-2">
+              <strong>Question 2: If a Scrum team gets stuck, because of things that are out of their control, who is responsible for removing those impediments?</strong>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2a" value="Development Team"><label class="form-check-label" for="q2a">The Development Team</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2b" value="Scrum Master"><label class="form-check-label" for="q2b">The Scrum Master</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2c" value="Project Manager"><label class="form-check-label" for="q2c">The Project Manager</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q2" id="q2d" value="Product Owner"><label class="form-check-label" for="q2d">The Product Owner</label></div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="q mb-2">
+              <strong>Question 3: A critical success factor for companies working with Mendix is:</strong>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q3" id="q3a" value="Small teams"><label class="form-check-label" for="q3a">Working in small cross-functional teams</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q3" id="q3b" value="OOP"><label class="form-check-label" for="q3b">Knowing object- oriented programming</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q3" id="q3c" value="Individually"><label class="form-check-label" for="q3c">Working individually on projects depending on expertise</label></div>
+              <div class="form-check"><input class="form-check-input" type="radio" name="q3" id="q3d" value="Waterfall"><label class="form-check-label" for="q3d">Implementing the waterfall project management approach</label></div>
+            </div>
+
+          </div>
+
+          <button type="button" id="submitQuiz2" class="btn btn-success">Enviar respuestas</button>
+        </form>
+
+        <div id="quiz2Results" class="mt-3" style="display:none"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center">
+    <div class="container">
+      <hr style="border-color: rgba(255,255,255,0.15)" />
+      <div><a href="index.html" class="text-white fw-bold">Volver a la portada</a></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // New correct answers for the 3-question quiz
+    const answers = {
+      q1: 'True',           // You can create a new app from the Mendix Portal -> True
+      q2: 'Scrum Master',   // Scrum Master removes impediments
+      q3: 'Small teams'     // Working in small cross-functional teams
+    };
+
+    document.getElementById('submitQuiz2').addEventListener('click', function() {
+      const form = document.getElementById('quiz2Form');
+      let score = 0, total = Object.keys(answers).length;
+
+      // q1
+      const q1 = (form.elements['q1'].value || '');
+      if (q1 === answers.q1) score++;
+      // q2
+      const q2 = (form.elements['q2'].value || '');
+      if (q2 === answers.q2) score++;
+      // q3
+      const q3 = (form.elements['q3'].value || '');
+      if (q3 === answers.q3) score++;
+
+      const out = document.getElementById('quiz2Results');
+      out.style.display = 'block';
+      if (score === total) {
+        out.innerHTML = `<div class="alert alert-success">¡Perfecto! Has respondido correctamente las ${total} preguntas.</div>`;
+      } else {
+        out.innerHTML = `<div class="alert alert-warning">Has respondido correctamente ${score} de ${total} preguntas. Respuestas correctas: <ul>${Object.entries(answers).map(([k,v])=>`<li>${k.toUpperCase()}: ${v}</li>`).join('')}</ul></div>`;
+      }
+      out.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+  </script>
+</body>
+</html>
